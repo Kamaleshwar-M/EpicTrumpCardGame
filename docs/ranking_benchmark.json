@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "sourceStandard": {
+    "ramayana": "Valmiki Ramayana",
+    "mahabharata": "Vyasa Mahabharata"
+  },
+  "approvedGlobalRange": { "minimum": 1, "maximum": 100 },
+  "status": "OWNER_REVIEW_REQUIRED",
+  "productionData": false,
+  "positionsAreGlobalRanks": false,
+  "remainingCharactersRanked": true,
+  "globalProposalCount": 100,
+  "globalRanksCover": [1, 100],
+  "globalProposalDataset": "docs/global_ranking_proposals.json",
+  "globalProposalDocument": "docs/global_ranking_proposals.md",
+  "allGlobalProposalsRequireOwnerReview": true,
+  "benchmarkReview": "docs/RANKING_BENCHMARK.md",
+  "methodology": "RANKING_METHODOLOGY.md",
+  "proposals": [
+    { "characterId": "ramayana_rama", "name": "Rama", "epic": "RAMAYANA", "cohortPosition": 1, "globalRank": 1, "status": "OWNER_REVIEW_REQUIRED", "references": ["Valmiki Ramayana, Bala Kanda, Sarga 67", "Valmiki Ramayana, Yuddha Kanda, Sarga 103 (benchmark locator)"] },
+    { "characterId": "ramayana_hanuman", "name": "Hanuman", "epic": "RAMAYANA", "cohortPosition": 2, "globalRank": 3, "status": "OWNER_REVIEW_REQUIRED", "references": ["Valmiki Ramayana, Sundara Kanda, Sargas 1 and 15"] },
+    { "characterId": "mahabharata_krishna", "name": "Krishna", "epic": "MAHABHARATA", "cohortPosition": 3, "globalRank": 4, "status": "OWNER_REVIEW_REQUIRED", "references": ["Vyasa Mahabharata, Udyoga Parva, Sections V and LXXXIII", "Bhishma Parva, Section XXVI"] },
+    { "characterId": "mahabharata_arjuna", "name": "Arjuna", "epic": "MAHABHARATA", "cohortPosition": 4, "globalRank": 5, "status": "OWNER_REVIEW_REQUIRED", "references": ["Vyasa Mahabharata, Virata Parva, Section LXVI", "Karna Parva, Sections 91-94"] },
+    { "characterId": "ramayana_ravana", "name": "Ravana", "epic": "RAMAYANA", "cohortPosition": 5, "globalRank": 6, "status": "OWNER_REVIEW_REQUIRED", "references": ["Valmiki Ramayana, Yuddha Kanda, Sarga 59", "Valmiki Ramayana, Yuddha Kanda, Sarga 103 (benchmark locator)"] },
+    { "characterId": "mahabharata_bhima", "name": "Bhima", "epic": "MAHABHARATA", "cohortPosition": 6, "globalRank": 8, "status": "OWNER_REVIEW_REQUIRED", "references": ["Vyasa Mahabharata, Shalya Parva, Section 58"] },
+    { "characterId": "mahabharata_karna", "name": "Karna", "epic": "MAHABHARATA", "cohortPosition": 7, "globalRank": 9, "status": "OWNER_REVIEW_REQUIRED", "references": ["Vyasa Mahabharata, Karna Parva, Sections 87-92"] }
+  ]
+}

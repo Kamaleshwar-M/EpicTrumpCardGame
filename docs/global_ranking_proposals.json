@@ -1,0 +1,1355 @@
+{
+  "schemaVersion": 1,
+  "sourceTraditions": {
+    "RAMAYANA": "Valmiki Ramayana",
+    "MAHABHARATA": "Vyasa Mahabharata"
+  },
+  "approvedRankRange": {
+    "minimum": 1,
+    "maximum": 100
+  },
+  "status": "OWNER_REVIEW_REQUIRED",
+  "productionData": false,
+  "sourceEditionNote": "Existing English translations are episode-finding aids only, not an owner-approved critical-edition baseline.",
+  "sourceIndex": {
+    "VR-Bala": "https://www.valmikiramayan.net/utf8/baala/sarga1/balasans1.htm",
+    "VR-Ayodhya": "https://valmikiramayan.net/ayodhya/ayodhya_contents.htm",
+    "VR-Aranya": "https://www.valmikiramayan.net/utf8/aranya/aranya_contents.htm",
+    "VR-Kish": "https://valmikiramayan.net/kish/kishkindha_contents.htm",
+    "VR-Sundara": "https://www.valmikiramayan.net/utf8/sundara/sundara_contents.htm",
+    "VR-Yuddha": "https://www.valmikiramayan.net/yuddha/yuddha_contents.htm",
+    "MB-Adi": "https://sacred-texts.com/hin/m01/index.htm",
+    "MB-Sabha": "https://sacred-texts.com/hin/m02/index.htm",
+    "MB-Virata": "https://sacred-texts.com/hin/m04/index.htm",
+    "MB-Udyoga": "https://sacred-texts.com/hin/m05/index.htm",
+    "MB-Bhishma": "https://sacred-texts.com/hin/m06/index.htm",
+    "MB-Drona": "https://original.sacred-texts.com/hin/m07/index.htm",
+    "MB-Karna": "https://sacred-texts.com/hin/m08/index.htm",
+    "MB-Shalya": "https://sacred-texts.com/hin/m09/index.htm",
+    "MB-Sauptika": "https://sacred-texts.com/hin/m10/index.htm",
+    "MB-Stri": "https://sacred-texts.com/hin/m11/index.htm",
+    "MB-Santi": "https://sacred-texts.com/hin/m12/index.htm"
+  },
+  "proposals": [
+    {
+      "proposedRank": 1,
+      "characterId": "ramayana_rama",
+      "characterName": "Rama",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Demonstrates exceptional archery and sustained leadership through the Lanka campaign; breaks Shiva's bow (Bala Kanda 67) and fights Ravana in Yuddha Kanda (the reviewed episode locator used by the original benchmark is Sarga 103). VR-Bala; VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Bala",
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 2,
+      "characterId": "mahabharata_bhishma",
+      "characterName": "Bhishma",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A central commander whose prolonged resistance shapes the war; his chosen time of death and counsel show resilience and judgment. Bhishma Parva, fall and bed-of-arrows episodes; exact section not fixed across editions. MB-Bhishma; MB-Santi.",
+      "sourceReferenceKeys": [
+        "MB-Bhishma",
+        "MB-Santi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 3,
+      "characterId": "ramayana_hanuman",
+      "characterName": "Hanuman",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Crosses the ocean, finds Sita, withstands Lanka's defenders, and returns decisive intelligence; Sundara Kanda 1 and 15. [VR-Sundara Sarga 1](https://valmikiramayan.net/utf8/sundara/sarga1/sundararoman1.htm); [Sarga 15](https://www.valmikiramayan.net/utf8/sundara/sarga15/sundararoman15.htm).",
+      "sourceReferenceKeys": [
+        "VR-Sundara"
+      ],
+      "directSourceUrls": [
+        "https://valmikiramayan.net/utf8/sundara/sarga1/sundararoman1.htm",
+        "https://www.valmikiramayan.net/utf8/sundara/sarga15/sundararoman15.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 4,
+      "characterId": "mahabharata_krishna",
+      "characterName": "Krishna",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "His peace mission and counsel to Arjuna demonstrate diplomacy, strategic judgment, and decisive contribution; Udyoga Parva V and LXXXIII; Bhagavad Gita, Bhishma Parva XXVI. MB-Udyoga; [Bhishma XXVI](https://sacred-texts.com/hin/m06/m06026.htm). Divinity is not a scoring bonus.",
+      "sourceReferenceKeys": [
+        "MB-Udyoga"
+      ],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m06/m06026.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 5,
+      "characterId": "mahabharata_arjuna",
+      "characterName": "Arjuna",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Routes the Kuru army at Virata and fights Karna in the climactic duel; Virata LXVI and Karna Parva XCI–XCIV. [Virata LXVI](https://sacred-texts.com/hin/m04/m04066.htm); [Karna XCI](https://sacred-texts.com/hin/m08/m08091.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m04/m04066.htm",
+        "https://sacred-texts.com/hin/m08/m08091.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 6,
+      "characterId": "ramayana_ravana",
+      "characterName": "Ravana",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Commands Lanka and personally fights Rama with formidable force; Yuddha Kanda 59 and the final duel (the original benchmark's reviewed duel locator is Sarga 103). VR-Yuddha; [Sarga 59](https://www.valmikiramayan.net/yuddha/sarga59/yuddharoman59.htm); [Sarga 103](https://www.valmikiramayan.net/utf8/yuddha/sarga103/yuddhasans103.htm).",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [
+        "https://www.valmikiramayan.net/yuddha/sarga59/yuddharoman59.htm",
+        "https://www.valmikiramayan.net/utf8/yuddha/sarga103/yuddhasans103.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 7,
+      "characterId": "mahabharata_dronacharya",
+      "characterName": "Dronacharya",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Master of arms and Kaurava commander whose formations and battlefield actions shape the war; Drona Parva. Exact section varies by episode and edition. MB-Drona.",
+      "sourceReferenceKeys": [
+        "MB-Drona"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 8,
+      "characterId": "mahabharata_bhima",
+      "characterName": "Bhima",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Exceptional strength and persistence, from major battlefield encounters to the mace duel with Duryodhana; Shalya Parva LVIII. [Shalya LVIII](https://sacred-texts.com/hin/m09/m09058.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m09/m09058.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 9,
+      "characterId": "mahabharata_karna",
+      "characterName": "Karna",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Demonstrates sustained high-level combat, command, and resilience, notably in his duel with Arjuna and night battle with Ghatotkacha; Karna XCI–XCII and Drona CLXXV–CLXXXII. [Drona CLXXV](https://sacred-texts.com/hin/m07/m07172.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m07/m07172.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 10,
+      "characterId": "ramayana_indrajit",
+      "characterName": "Indrajit",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Uses concealment and weapons to disable Rama and Lakshmana, then fights Lakshmana in a decisive duel; Yuddha Kanda 44–45 and 85–90. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 11,
+      "characterId": "ramayana_lakshmana",
+      "characterName": "Lakshmana",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Sustains the exile and defeats Indrajit, a decisive military achievement; Yuddha Kanda 85–90. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 12,
+      "characterId": "ramayana_vali",
+      "characterName": "Vali",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Feared for extraordinary strength; his duel with Sugriva demonstrates combat ability, and his last counsel transfers political responsibility to Sugriva and Angada; Kishkindha 16 and 22. [Kishkindha 16](https://www.valmikiramayan.net/utf8/kish/sarga16/kishkindhaitrans16.htm); [22](https://www.valmikiramayan.net/utf8/kish/sarga22/kishkindharoman22.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://www.valmikiramayan.net/utf8/kish/sarga16/kishkindhaitrans16.htm",
+        "https://www.valmikiramayan.net/utf8/kish/sarga22/kishkindharoman22.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 13,
+      "characterId": "ramayana_kumbhakarna",
+      "characterName": "Kumbhakarna",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Enters battle despite recognizing Ravana's error and causes major destruction before falling; Yuddha Kanda 63–67. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 14,
+      "characterId": "mahabharata_ashwatthama",
+      "characterName": "Ashwatthama",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A powerful warrior whose night attack devastates the sleeping camp; the act is treated as strategic impact, not moral merit. Sauptika Parva. MB-Sauptika.",
+      "sourceReferenceKeys": [
+        "MB-Sauptika"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 15,
+      "characterId": "mahabharata_duryodhana",
+      "characterName": "Duryodhana",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Leads the Kaurava side through the war and demonstrates substantial mace skill and resilience; final duel, Shalya LVIII. [Shalya LVIII](https://sacred-texts.com/hin/m09/m09058.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m09/m09058.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 16,
+      "characterId": "ramayana_sita",
+      "characterName": "Sita",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Sustains captivity without yielding and exercises resolve and judgment in Lanka; Aranya Kanda abduction, Sundara Kanda Ashoka episodes, and Yuddha Kanda return. Exact sargas for all cited scenes not fixed here. VR-Aranya; VR-Sundara; VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Aranya",
+        "VR-Sundara",
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 17,
+      "characterId": "mahabharata_abhimanyu",
+      "characterName": "Abhimanyu",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Penetrates the battle formation and resists multiple senior warriors before being killed; Abhimanyu-badha, Drona Parva. MB-Drona.",
+      "sourceReferenceKeys": [
+        "MB-Drona"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 18,
+      "characterId": "ramayana_parashurama",
+      "characterName": "Parashurama",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "His challenge to Rama presents a formidable weapon-bearing test; Bala Kanda 75. This proposal uses the demonstrated episode, not avatar status. VR-Bala.",
+      "sourceReferenceKeys": [
+        "VR-Bala"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 19,
+      "characterId": "ramayana_sugriva",
+      "characterName": "Sugriva",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Builds the alliance, organizes the search, and leads the Vanara kingdom's contribution; Kishkindha 5–16 and Yuddha Kanda. VR-Kish; VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Kish",
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 20,
+      "characterId": "mahabharata_yudhishthira",
+      "characterName": "Yudhishthira",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Shows endurance, judgment, and leadership across exile and rule; the Yaksha dialogue and post-war governance are key evidence. Vana and Santi Parvas; exact locator varies. MB-Santi.",
+      "sourceReferenceKeys": [
+        "MB-Santi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 21,
+      "characterId": "mahabharata_draupadi",
+      "characterName": "Draupadi",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Her public challenge after the dice game and counsel during exile make her a persistent political and moral force; Sabha and Vana Parvas. MB-Sabha.",
+      "sourceReferenceKeys": [
+        "MB-Sabha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 22,
+      "characterId": "ramayana_vishwamitra",
+      "characterName": "Vishwamitra",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Protects the sacrifice, trains Rama in celestial weapons, and guides him through major trials; Bala Kanda 20–30 and 45–49. VR-Bala.",
+      "sourceReferenceKeys": [
+        "VR-Bala"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 23,
+      "characterId": "ramayana_vibhishana",
+      "characterName": "Vibhishana",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Gives reasoned counsel to Ravana, defects when it is rejected, supplies strategic intelligence, and rules Lanka after the war; Yuddha Kanda 9–19 and 84–89. [Sarga 10](https://www.valmikiramayan.net/utf8/yuddha/sarga10/yuddhasans10.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://www.valmikiramayan.net/utf8/yuddha/sarga10/yuddhasans10.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 24,
+      "characterId": "mahabharata_ghatotkacha",
+      "characterName": "Ghatotkacha",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Uses illusion and night-fighting to threaten Karna and force use of the one-use weapon; Drona Parva CLXXI–CLXXXII. [Drona CLXXV](https://sacred-texts.com/hin/m07/m07172.htm); [CLXXXII](https://sacred-texts.com/hin/m07/m07179.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m07/m07172.htm",
+        "https://sacred-texts.com/hin/m07/m07179.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 25,
+      "characterId": "mahabharata_balarama",
+      "characterName": "Balarama",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Recognized as an exceptional mace teacher and intervenes around the final duel; Shalya Parva LVIII describes his arrival and judgment. [Shalya LVIII](https://sacred-texts.com/hin/m09/m09058.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m09/m09058.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 26,
+      "characterId": "mahabharata_dhrishtadyumna",
+      "characterName": "Dhrishtadyumna",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Leads Panchala forces and kills Drona after the latter is disarmed; Drona-vadha Parva. MB-Drona.",
+      "sourceReferenceKeys": [
+        "MB-Drona"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 27,
+      "characterId": "mahabharata_satyaki",
+      "characterName": "Satyaki",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A leading warrior who breaks through formations and fights several commanders; Drona Parva. MB-Drona.",
+      "sourceReferenceKeys": [
+        "MB-Drona"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 28,
+      "characterId": "ramayana_bharata",
+      "characterName": "Bharata",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Refuses to treat the throne as his own and governs as Rama's regent with the sandals as symbol; Ayodhya Kanda 112–115. [Ayodhya 115](https://www.valmikiramayan.net/utf8/ayodhya/sarga115/ayodhyaroman115.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://www.valmikiramayan.net/utf8/ayodhya/sarga115/ayodhyaroman115.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 29,
+      "characterId": "mahabharata_jayadratha",
+      "characterName": "Jayadratha",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "His role in blocking the Pandavas from reaching Abhimanyu makes him pivotal in the formation episode; Drona Parva, Jayadratha-vadha. MB-Drona.",
+      "sourceReferenceKeys": [
+        "MB-Drona"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 30,
+      "characterId": "mahabharata_shakuni",
+      "characterName": "Shakuni",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "His dice play changes the political course of the epic and his later defeat closes that campaign; Sabha Parva dice episode and Shalya Parva. MB-Sabha; MB-Shalya.",
+      "sourceReferenceKeys": [
+        "MB-Sabha",
+        "MB-Shalya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 31,
+      "characterId": "mahabharata_ekalavya",
+      "characterName": "Ekalavya",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Demonstrates exceptional self-taught archery; Adi Parva's account also records the loss of his thumb. [Adi Parva section on Ekalavya](https://sacred-texts.com/hin/m01/m01135.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m01/m01135.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 32,
+      "characterId": "ramayana_jatayu",
+      "characterName": "Jatayu",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Attacks Ravana to rescue Sita despite age and mortal risk, then gives Rama crucial information; Aranya Kanda 14 and 67–68. VR-Aranya.",
+      "sourceReferenceKeys": [
+        "VR-Aranya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 33,
+      "characterId": "ramayana_angada",
+      "characterName": "Angada",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Serves as envoy to Ravana and fights in Lanka, including the Mahaparsva episode; Yuddha Kanda 41 and 98. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 34,
+      "characterId": "mahabharata_jarasandha",
+      "characterName": "Jarasandha",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "His rule and imprisonment of kings form a major obstacle; Bhima defeats him in the wrestling encounter; Sabha Parva. MB-Sabha.",
+      "sourceReferenceKeys": [
+        "MB-Sabha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 35,
+      "characterId": "mahabharata_shishupala",
+      "characterName": "Shishupala",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Challenges Krishna at the Rajasuya and is killed after a sustained public confrontation; Sabha Parva, Sisupala episode. MB-Sabha.",
+      "sourceReferenceKeys": [
+        "MB-Sabha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 36,
+      "characterId": "ramayana_janaka",
+      "characterName": "Janaka",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "His court's bow challenge is a decisive test and he shows considered judgment in the marriage and exile episodes; Bala Kanda 67 and Ayodhya Kanda. VR-Bala; VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Bala",
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 37,
+      "characterId": "ramayana_jambavan",
+      "characterName": "Jambavan",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Counsels Hanuman to recognize and use his capacity for the ocean crossing; Kishkindha/Sundara transition. Exact sarga not verified in the locator set. VR-Kish; VR-Sundara.",
+      "sourceReferenceKeys": [
+        "VR-Kish",
+        "VR-Sundara"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 38,
+      "characterId": "mahabharata_shalya",
+      "characterName": "Shalya",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A formidable fighter and charioteer who commands the Kaurava forces late in the war; Karna and Shalya Parvas. MB-Karna; MB-Shalya.",
+      "sourceReferenceKeys": [
+        "MB-Karna",
+        "MB-Shalya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 39,
+      "characterId": "ramayana_nala",
+      "characterName": "Nala",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Takes part in building the bridge to Lanka, an exceptional engineering contribution; Yuddha Kanda 22. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 40,
+      "characterId": "ramayana_nila",
+      "characterName": "Nila",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Participates in bridge construction and commands in the Lanka campaign; Yuddha Kanda 22 and battle episodes. Exact battle sarga not verified here. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 41,
+      "characterId": "mahabharata_dushasana",
+      "characterName": "Dushasana",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A senior Kaurava combatant whose actions and death are central to Bhima's vow; Sabha and Karna Parvas. MB-Sabha; MB-Karna.",
+      "sourceReferenceKeys": [
+        "MB-Sabha",
+        "MB-Karna"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 42,
+      "characterId": "mahabharata_kripacharya",
+      "characterName": "Kripacharya",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A senior teacher and durable battlefield survivor who remains active through the war and aftermath; Adi, Drona, and Sauptika Parvas. MB-Adi; MB-Drona; MB-Sauptika.",
+      "sourceReferenceKeys": [
+        "MB-Adi",
+        "MB-Drona",
+        "MB-Sauptika"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 43,
+      "characterId": "mahabharata_shikhandi",
+      "characterName": "Shikhandi",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Plays the direct tactical role that enables Arjuna to bring Bhishma down; Bhishma Parva, Bhishma's fall. MB-Bhishma.",
+      "sourceReferenceKeys": [
+        "MB-Bhishma"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 44,
+      "characterId": "ramayana_atikaya",
+      "characterName": "Atikaya",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "A formidable Rakshasa warrior who requires Lakshmana's focused effort to defeat; Yuddha Kanda 71. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 45,
+      "characterId": "ramayana_prahasta",
+      "characterName": "Prahasta",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Ravana's senior commander who leads Lanka's defense and is defeated in battle; Yuddha Kanda 12 and 57–58. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 46,
+      "characterId": "ramayana_trishira",
+      "characterName": "Trishira",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Enters battle as a major Rakshasa fighter and is killed by Hanuman; Yuddha Kanda 70. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 47,
+      "characterId": "ramayana_narantaka",
+      "characterName": "Narantaka",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Leads a destructive charge and is killed by Angada; Yuddha Kanda 69. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 48,
+      "characterId": "ramayana_devantaka",
+      "characterName": "Devantaka",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Participates in the Lanka battle and is killed by Hanuman; Yuddha Kanda battle sequence. Exact sarga locator not independently checked. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 49,
+      "characterId": "mahabharata_dhrishtaketu",
+      "characterName": "Dhrishtaketu",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Fights on the Pandava side and is named among the slain warriors; Drona Parva. The text gives limited individual characterization. MB-Drona.",
+      "sourceReferenceKeys": [
+        "MB-Drona"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 50,
+      "characterId": "mahabharata_nakula",
+      "characterName": "Nakula",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A capable Pandava warrior who survives the war and contributes to campaigns; Sabha digvijaya and Drona/Karna battle episodes. MB-Sabha; MB-Drona; MB-Karna.",
+      "sourceReferenceKeys": [
+        "MB-Sabha",
+        "MB-Drona",
+        "MB-Karna"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 51,
+      "characterId": "mahabharata_sahadeva",
+      "characterName": "Sahadeva",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Contributes as a warrior and campaign leader; Karna Parva CLXVI records a sustained exchange with Karna. [Karna-era Drona section](https://sacred-texts.com/hin/m07/m07163.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m07/m07163.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 52,
+      "characterId": "mahabharata_kunti",
+      "characterName": "Kunti",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Her decisions preserve the Pandavas' survival and shape their political course; Adi Parva and Udyoga Parva. Exact section references for these episodes not fixed here. MB-Adi; MB-Udyoga.",
+      "sourceReferenceKeys": [
+        "MB-Adi",
+        "MB-Udyoga"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 53,
+      "characterId": "mahabharata_vidura",
+      "characterName": "Vidura",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Repeatedly gives reasoned counsel against destructive policy; Vidura-niti and dice-game warnings. Udyoga and Sabha Parvas. MB-Sabha; MB-Udyoga.",
+      "sourceReferenceKeys": [
+        "MB-Sabha",
+        "MB-Udyoga"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 54,
+      "characterId": "ramayana_vashistha",
+      "characterName": "Vashistha",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Serves as royal preceptor and stabilizing counselor during succession and Bharata's regency; Ayodhya Kanda. Exact sarga locator not fixed here. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 55,
+      "characterId": "ramayana_agastya",
+      "characterName": "Agastya",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Gives Rama guidance and weapons before the Lanka campaign; Aranya Kanda and Yuddha Kanda 105. VR-Aranya; VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Aranya",
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 56,
+      "characterId": "ramayana_guha",
+      "characterName": "Guha",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Provides loyal assistance and safe passage at the beginning of the exile; Ayodhya Kanda, forest departure episode. Exact sarga not verified here. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 57,
+      "characterId": "ramayana_shabari",
+      "characterName": "Shabari",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Receives Rama and directs him toward Sugriva, advancing the search through hospitality and guidance; Aranya Kanda 74. VR-Aranya.",
+      "sourceReferenceKeys": [
+        "VR-Aranya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 58,
+      "characterId": "ramayana_tara",
+      "characterName": "Tara",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Warns Vali against the second challenge and gives politically perceptive counsel; Kishkindha 15–16. [Kishkindha contents](https://valmikiramayan.net/kish/kishkindha_contents.htm); [Sarga 16](https://www.valmikiramayan.net/utf8/kish/sarga16/kishkindhaitrans16.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://valmikiramayan.net/kish/kishkindha_contents.htm",
+        "https://www.valmikiramayan.net/utf8/kish/sarga16/kishkindhaitrans16.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 59,
+      "characterId": "ramayana_sampati",
+      "characterName": "Sampati",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Supplies the search party with the location of Sita, changing the mission's prospects; Kishkindha Kanda, Sampati episode. Exact sarga locator not verified here. VR-Kish.",
+      "sourceReferenceKeys": [
+        "VR-Kish"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 60,
+      "characterId": "ramayana_maricha",
+      "characterName": "Maricha",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "His deception as the golden deer diverts Rama and enables Sita's abduction; Aranya Kanda. The exact sarga locator is not asserted here. VR-Aranya.",
+      "sourceReferenceKeys": [
+        "VR-Aranya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 61,
+      "characterId": "ramayana_tataka",
+      "characterName": "Tataka",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Presents a dangerous trial for Rama and is defeated in the forest; Bala Kanda 24–26. VR-Bala.",
+      "sourceReferenceKeys": [
+        "VR-Bala"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 62,
+      "characterId": "ramayana_surpanakha",
+      "characterName": "Surpanakha",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Her encounter with Rama and Lakshmana triggers a chain of events that leads to the war; Aranya Kanda. Exact sarga not verified here. VR-Aranya.",
+      "sourceReferenceKeys": [
+        "VR-Aranya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 63,
+      "characterId": "ramayana_akampana",
+      "characterName": "Akampana",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Serves in Ravana's forces and is dispatched into the Lanka campaign; Yuddha Kanda 55–56. VR-Yuddha.",
+      "sourceReferenceKeys": [
+        "VR-Yuddha"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 64,
+      "characterId": "ramayana_shatrughna",
+      "characterName": "Shatrughna",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Supports Bharata and the royal household; later Lavanasura combat is attributed in Uttara Kanda traditions, but the exact Valmiki locator was not verified for this proposal. VR-Ayodhya; Uttara episode locator unavailable.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 65,
+      "characterId": "ramayana_dasharatha",
+      "characterName": "Dasharatha",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "His vow and succession decisions drive the exile; earlier campaigns are narrated as royal history. Ayodhya Kanda opening and exile episodes; exact locator not fixed here. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 66,
+      "characterId": "ramayana_sumantra",
+      "characterName": "Sumantra",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Acts as charioteer and counselor during the exile departure and return journeys; Ayodhya Kanda. Exact sarga locator not verified here. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 67,
+      "characterId": "ramayana_valmiki",
+      "characterName": "Valmiki",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Frames the epic and shelters/teaches Lava and Kusha in Uttara Kanda; contribution is literary and custodial rather than battlefield. Exact sarga not verified here. VR-Bala; Uttara locator unavailable.",
+      "sourceReferenceKeys": [
+        "VR-Bala"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 68,
+      "characterId": "ramayana_trijata",
+      "characterName": "Trijata",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Her dream gives Sita hope and she restrains the Rakshasis; Sundara Kanda 27. [Sundara 27](https://www.valmikiramayan.net/sundara/sarga27/sundaraitrans27.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://www.valmikiramayan.net/sundara/sarga27/sundaraitrans27.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 69,
+      "characterId": "ramayana_ahalya",
+      "characterName": "Ahalya",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Her episode is a significant restoration scene for Rama but contains little demonstrated strategic or combat action by Ahalya; Bala Kanda, Ahalya episode. Exact sarga locator not fixed here. VR-Bala.",
+      "sourceReferenceKeys": [
+        "VR-Bala"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 70,
+      "characterId": "ramayana_kaikeyi",
+      "characterName": "Kaikeyi",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Her demands alter the succession and initiate the exile; the effect is immense but direct feats in the selected criteria are limited. Ayodhya Kanda, two-boon episode; exact sarga not fixed here. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 71,
+      "characterId": "ramayana_kausalya",
+      "characterName": "Kausalya",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Shows endurance and counsel during the exile and succession crisis, with limited direct military or strategic action; Ayodhya Kanda. Exact sarga not verified here. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 72,
+      "characterId": "ramayana_sumitra",
+      "characterName": "Sumitra",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Her counsel supports Lakshmana's service to Rama during exile; Ayodhya Kanda. Exact sarga locator not verified here. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 73,
+      "characterId": "mahabharata_sanjaya",
+      "characterName": "Sanjaya",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Narrates the war with exceptional scope and gives Dhritarashtra sustained counsel; Udyoga and Bhishma Parvas, including the Bhagavad Gita frame. MB-Udyoga; MB-Bhishma.",
+      "sourceReferenceKeys": [
+        "MB-Udyoga",
+        "MB-Bhishma"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 74,
+      "characterId": "mahabharata_yuyutsu",
+      "characterName": "Yuyutsu",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Chooses the Pandava side before the war and survives; Udyoga Parva departure/choice episode. Exact section locator not verified here. MB-Udyoga.",
+      "sourceReferenceKeys": [
+        "MB-Udyoga"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 75,
+      "characterId": "mahabharata_virata",
+      "characterName": "Virata",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Provides refuge to the Pandavas and commits his kingdom to their alliance; Virata and Udyoga Parvas. Exact locator for the alliance not fixed here. MB-Virata; MB-Udyoga.",
+      "sourceReferenceKeys": [
+        "MB-Virata",
+        "MB-Udyoga"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 76,
+      "characterId": "mahabharata_uttara",
+      "characterName": "Uttara",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Initially shows fear, then returns with Arjuna as charioteer during the cattle raid; Virata Parva LXVI. [Virata LXVI](https://sacred-texts.com/hin/m04/m04066.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m04/m04066.htm"
+      ],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 77,
+      "characterId": "mahabharata_gandhari",
+      "characterName": "Gandhari",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Her grief and later curse shape the aftermath; Stri Parva and Mausala Parva. These are consequential but not combat feats. MB-Stri.",
+      "sourceReferenceKeys": [
+        "MB-Stri"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 78,
+      "characterId": "mahabharata_dhritarashtra",
+      "characterName": "Dhritarashtra",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "His choices and inability to restrain the court affect the war; later he receives extensive moral instruction. Sabha, Udyoga, and Santi Parvas. MB-Sabha; MB-Udyoga; MB-Santi.",
+      "sourceReferenceKeys": [
+        "MB-Sabha",
+        "MB-Udyoga",
+        "MB-Santi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 79,
+      "characterId": "mahabharata_pandu",
+      "characterName": "Pandu",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Rules the kingdom before the Pandavas' birth and his forest curse shapes their origin; Adi Parva. MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 80,
+      "characterId": "mahabharata_shantanu",
+      "characterName": "Shantanu",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "His choices initiate the succession chain central to the Kuru history; Adi Parva, Shantanu-Ganga and Satyavati episodes. MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 81,
+      "characterId": "mahabharata_satyavati",
+      "characterName": "Satyavati",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Makes consequential dynastic decisions that preserve the Kuru line; Adi Parva. Exact section locator not fixed here. MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 82,
+      "characterId": "mahabharata_vyasa",
+      "characterName": "Vyasa",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "As seer and narrator, advises the Kuru family and shapes the dynastic continuation; Adi and Udyoga Parvas. The proposal does not award rank for authorship alone. MB-Adi; MB-Udyoga.",
+      "sourceReferenceKeys": [
+        "MB-Adi",
+        "MB-Udyoga"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 83,
+      "characterId": "mahabharata_madri",
+      "characterName": "Madri",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Her role in the Pandu household and the twins' birth is recorded, but direct demonstrated action in the selected criteria is limited; Adi Parva. MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 84,
+      "characterId": "mahabharata_subhadra",
+      "characterName": "Subhadra",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Her marriage to Arjuna and maternal role connect the Pandava alliance and Abhimanyu's line; Adi Parva. Exact locator not fixed here. MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 85,
+      "characterId": "mahabharata_devaki",
+      "characterName": "Devaki",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Her endurance under Kamsa's imprisonment is part of Krishna's birth narrative; the exact episode locator in the selected Mahabharata recension was not verified. Exact reference unavailable.",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 86,
+      "characterId": "mahabharata_vasudeva",
+      "characterName": "Vasudeva",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Acts in the Krishna birth and family narrative; no episode locator demonstrating a broader feat under the chosen criteria was verified. Exact reference unavailable.",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 87,
+      "characterId": "mahabharata_ugrasena",
+      "characterName": "Ugrasena",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Appears as a restored ruler in Krishna's political context, but a specific demonstrated feat in the selected text was not verified. Exact reference unavailable.",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 88,
+      "characterId": "mahabharata_rukmini",
+      "characterName": "Rukmini",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Udyoga Parva XLVIII recounts Krishna carrying Rukmini away; the passage establishes her place in the political episode but does not by itself provide extensive individual feats for the shared criteria. [Udyoga XLVIII](https://sacred-texts.com/hin/m05/m05048.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://sacred-texts.com/hin/m05/m05048.htm"
+      ],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 89,
+      "characterId": "mahabharata_hidimbi",
+      "characterName": "Hidimbi",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Chooses to aid Bhima and becomes Ghatotkacha's mother in the Adi Parva forest episode; exact section locator not fixed here. MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 90,
+      "characterId": "mahabharata_hidimba",
+      "characterName": "Hidimba",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "Presents a danger to the Pandavas and is killed by Bhima in the Adi Parva forest episode; MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 91,
+      "characterId": "ramayana_ruma",
+      "characterName": "Ruma",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Her captivity under Vali forms part of Sugriva's account, but no independent feat under the selected ranking criteria was verified; Kishkindha Kanda. Exact sarga unavailable. VR-Kish.",
+      "sourceReferenceKeys": [
+        "VR-Kish"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 92,
+      "characterId": "ramayana_urmila",
+      "characterName": "Urmila",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Present in the family and exile narrative, but no independently demonstrated feat relevant to the shared criteria was verified. Ayodhya Kanda context; exact episode reference unavailable. VR-Ayodhya.",
+      "sourceReferenceKeys": [
+        "VR-Ayodhya"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 93,
+      "characterId": "ramayana_mandavi",
+      "characterName": "Mandavi",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Appears in the royal family/marriage context; no individual feat under the shared criteria was verified. Exact episode reference unavailable.",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 94,
+      "characterId": "ramayana_shrutakirti",
+      "characterName": "Shrutakirti",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Appears in the royal family/marriage context; no individual feat under the shared criteria was verified. Exact episode reference unavailable.",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 95,
+      "characterId": "ramayana_lava",
+      "characterName": "Lava",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "Bala Kanda 4 identifies Lava and Kusha as trained reciters of the epic; the familiar horse-sacrifice battle episode has textual/edition concerns, and an exact Valmiki locator was not verified here. [Bala Kanda 4](https://www.valmikiramayan.net/utf8/baala/sarga4/balasans4.htm).",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [
+        "https://www.valmikiramayan.net/utf8/baala/sarga4/balasans4.htm"
+      ],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 96,
+      "characterId": "mahabharata_kritavarma",
+      "characterName": "Kritavarma",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "A Kaurava-aligned warrior active in the war and night assault; Sauptika Parva. Individual feat evidence is narrower than senior commanders'. MB-Sauptika.",
+      "sourceReferenceKeys": [
+        "MB-Sauptika"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 97,
+      "characterId": "ramayana_subahu",
+      "characterName": "Subahu",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "A limited early antagonist defeated by Rama during Vishwamitra's sacrifice episode; Bala Kanda 30. VR-Bala.",
+      "sourceReferenceKeys": [
+        "VR-Bala"
+      ],
+      "directSourceUrls": [],
+      "confidence": "MEDIUM",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 98,
+      "characterId": "ramayana_ahiravana",
+      "characterName": "Ahiravana",
+      "epic": "RAMAYANA",
+      "justificationAndEpisodeEvidence": "No supporting episode was verified in Valmiki's *Ramayana* for this catalogue character. The familiar episode may belong to a later tradition; no feat or exact reference is asserted.",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 99,
+      "characterId": "mahabharata_barbarika",
+      "characterName": "Barbarika",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "No supporting episode was verified in Vyasa's *Mahabharata* for this catalogue character. Do not import later folklore without owner approval; no feat or exact reference is asserted.",
+      "sourceReferenceKeys": [],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    },
+    {
+      "proposedRank": 100,
+      "characterId": "mahabharata_ganga",
+      "characterName": "Ganga",
+      "epic": "MAHABHARATA",
+      "justificationAndEpisodeEvidence": "The text records her role in Bhishma's origin, but no individually demonstrated combat or strategic feat matching the shared ranking dimensions was verified; Adi Parva. MB-Adi.",
+      "sourceReferenceKeys": [
+        "MB-Adi"
+      ],
+      "directSourceUrls": [],
+      "confidence": "LOW",
+      "reviewStatus": "OWNER_REVIEW_REQUIRED"
+    }
+  ]
+}

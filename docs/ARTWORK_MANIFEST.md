@@ -1,0 +1,111 @@
+# Artwork manifest
+
+Source-derived inventory of expected image paths. This is a mapping inventory, not evidence that image assets exist. The inspected project contains 0 character artwork files. `CharacterArtwork` reads Android assets and falls back visibly when opening fails. The inspected source tree contained no `app/src/main/assets/cards/` files; every row was therefore recorded as Missing at documentation creation. Recheck file presence when artwork is added. No dimensions/style are set here; see [guidelines](ARTWORK_GUIDELINES.md).
+
+| Epic | Character | Catalogue ID | Expected asset | Asset status | Generation/source status | Review status |
+| --- | --- | --- | --- | --- | --- | --- |
+| ramayana | Rama | `ramayana_rama` | `cards/ramayana_rama.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Sita | `ramayana_sita` | `cards/ramayana_sita.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Lakshmana | `ramayana_lakshmana` | `cards/ramayana_lakshmana.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Bharata | `ramayana_bharata` | `cards/ramayana_bharata.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Shatrughna | `ramayana_shatrughna` | `cards/ramayana_shatrughna.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Hanuman | `ramayana_hanuman` | `cards/ramayana_hanuman.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Ravana | `ramayana_ravana` | `cards/ramayana_ravana.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Lava | `ramayana_lava` | `cards/ramayana_lava.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Dasharatha | `ramayana_dasharatha` | `cards/ramayana_dasharatha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Kaikeyi | `ramayana_kaikeyi` | `cards/ramayana_kaikeyi.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Kausalya | `ramayana_kausalya` | `cards/ramayana_kausalya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Sumitra | `ramayana_sumitra` | `cards/ramayana_sumitra.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Janaka | `ramayana_janaka` | `cards/ramayana_janaka.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Urmila | `ramayana_urmila` | `cards/ramayana_urmila.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Mandavi | `ramayana_mandavi` | `cards/ramayana_mandavi.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Shrutakirti | `ramayana_shrutakirti` | `cards/ramayana_shrutakirti.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Vibhishana | `ramayana_vibhishana` | `cards/ramayana_vibhishana.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Kumbhakarna | `ramayana_kumbhakarna` | `cards/ramayana_kumbhakarna.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Indrajit | `ramayana_indrajit` | `cards/ramayana_indrajit.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Surpanakha | `ramayana_surpanakha` | `cards/ramayana_surpanakha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Maricha | `ramayana_maricha` | `cards/ramayana_maricha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Subahu | `ramayana_subahu` | `cards/ramayana_subahu.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Tataka | `ramayana_tataka` | `cards/ramayana_tataka.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Jatayu | `ramayana_jatayu` | `cards/ramayana_jatayu.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Sampati | `ramayana_sampati` | `cards/ramayana_sampati.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Sugriva | `ramayana_sugriva` | `cards/ramayana_sugriva.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Vali | `ramayana_vali` | `cards/ramayana_vali.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Angada | `ramayana_angada` | `cards/ramayana_angada.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Jambavan | `ramayana_jambavan` | `cards/ramayana_jambavan.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Nala | `ramayana_nala` | `cards/ramayana_nala.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Nila | `ramayana_nila` | `cards/ramayana_nila.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Tara | `ramayana_tara` | `cards/ramayana_tara.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Ruma | `ramayana_ruma` | `cards/ramayana_ruma.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Akampana | `ramayana_akampana` | `cards/ramayana_akampana.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Prahasta | `ramayana_prahasta` | `cards/ramayana_prahasta.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Atikaya | `ramayana_atikaya` | `cards/ramayana_atikaya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Trishira | `ramayana_trishira` | `cards/ramayana_trishira.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Devantaka | `ramayana_devantaka` | `cards/ramayana_devantaka.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Narantaka | `ramayana_narantaka` | `cards/ramayana_narantaka.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Ahiravana | `ramayana_ahiravana` | `cards/ramayana_ahiravana.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Shabari | `ramayana_shabari` | `cards/ramayana_shabari.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Ahalya | `ramayana_ahalya` | `cards/ramayana_ahalya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Vishwamitra | `ramayana_vishwamitra` | `cards/ramayana_vishwamitra.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Vashistha | `ramayana_vashistha` | `cards/ramayana_vashistha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Agastya | `ramayana_agastya` | `cards/ramayana_agastya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Parashurama | `ramayana_parashurama` | `cards/ramayana_parashurama.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Guha | `ramayana_guha` | `cards/ramayana_guha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Valmiki | `ramayana_valmiki` | `cards/ramayana_valmiki.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Sumantra | `ramayana_sumantra` | `cards/ramayana_sumantra.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| ramayana | Trijata | `ramayana_trijata` | `cards/ramayana_trijata.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Krishna | `mahabharata_krishna` | `cards/mahabharata_krishna.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Arjuna | `mahabharata_arjuna` | `cards/mahabharata_arjuna.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Karna | `mahabharata_karna` | `cards/mahabharata_karna.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Bhima | `mahabharata_bhima` | `cards/mahabharata_bhima.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Yudhishthira | `mahabharata_yudhishthira` | `cards/mahabharata_yudhishthira.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Nakula | `mahabharata_nakula` | `cards/mahabharata_nakula.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Sahadeva | `mahabharata_sahadeva` | `cards/mahabharata_sahadeva.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Duryodhana | `mahabharata_duryodhana` | `cards/mahabharata_duryodhana.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Dushasana | `mahabharata_dushasana` | `cards/mahabharata_dushasana.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Bhishma | `mahabharata_bhishma` | `cards/mahabharata_bhishma.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Dronacharya | `mahabharata_dronacharya` | `cards/mahabharata_dronacharya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Ashwatthama | `mahabharata_ashwatthama` | `cards/mahabharata_ashwatthama.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Kripacharya | `mahabharata_kripacharya` | `cards/mahabharata_kripacharya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Shakuni | `mahabharata_shakuni` | `cards/mahabharata_shakuni.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Gandhari | `mahabharata_gandhari` | `cards/mahabharata_gandhari.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Dhritarashtra | `mahabharata_dhritarashtra` | `cards/mahabharata_dhritarashtra.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Kunti | `mahabharata_kunti` | `cards/mahabharata_kunti.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Madri | `mahabharata_madri` | `cards/mahabharata_madri.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Draupadi | `mahabharata_draupadi` | `cards/mahabharata_draupadi.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Subhadra | `mahabharata_subhadra` | `cards/mahabharata_subhadra.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Abhimanyu | `mahabharata_abhimanyu` | `cards/mahabharata_abhimanyu.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Ghatotkacha | `mahabharata_ghatotkacha` | `cards/mahabharata_ghatotkacha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Vidura | `mahabharata_vidura` | `cards/mahabharata_vidura.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Pandu | `mahabharata_pandu` | `cards/mahabharata_pandu.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Shantanu | `mahabharata_shantanu` | `cards/mahabharata_shantanu.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Satyavati | `mahabharata_satyavati` | `cards/mahabharata_satyavati.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Vyasa | `mahabharata_vyasa` | `cards/mahabharata_vyasa.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Balarama | `mahabharata_balarama` | `cards/mahabharata_balarama.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Satyaki | `mahabharata_satyaki` | `cards/mahabharata_satyaki.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Kritavarma | `mahabharata_kritavarma` | `cards/mahabharata_kritavarma.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Jayadratha | `mahabharata_jayadratha` | `cards/mahabharata_jayadratha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Shalya | `mahabharata_shalya` | `cards/mahabharata_shalya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Shikhandi | `mahabharata_shikhandi` | `cards/mahabharata_shikhandi.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Dhrishtadyumna | `mahabharata_dhrishtadyumna` | `cards/mahabharata_dhrishtadyumna.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Dhrishtaketu | `mahabharata_dhrishtaketu` | `cards/mahabharata_dhrishtaketu.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Virata | `mahabharata_virata` | `cards/mahabharata_virata.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Uttara | `mahabharata_uttara` | `cards/mahabharata_uttara.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Ganga | `mahabharata_ganga` | `cards/mahabharata_ganga.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Hidimbi | `mahabharata_hidimbi` | `cards/mahabharata_hidimbi.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Hidimba | `mahabharata_hidimba` | `cards/mahabharata_hidimba.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Barbarika | `mahabharata_barbarika` | `cards/mahabharata_barbarika.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Ekalavya | `mahabharata_ekalavya` | `cards/mahabharata_ekalavya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Jarasandha | `mahabharata_jarasandha` | `cards/mahabharata_jarasandha.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Shishupala | `mahabharata_shishupala` | `cards/mahabharata_shishupala.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Rukmini | `mahabharata_rukmini` | `cards/mahabharata_rukmini.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Devaki | `mahabharata_devaki` | `cards/mahabharata_devaki.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Vasudeva | `mahabharata_vasudeva` | `cards/mahabharata_vasudeva.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Ugrasena | `mahabharata_ugrasena` | `cards/mahabharata_ugrasena.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Sanjaya | `mahabharata_sanjaya` | `cards/mahabharata_sanjaya.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+| mahabharata | Yuyutsu | `mahabharata_yuyutsu` | `cards/mahabharata_yuyutsu.webp` | Missing | NOT_GENERATED | NOT_REVIEWED |
+
+
+Prompt entries are proposals, not generated or reviewed artwork. See [individual prompts](CHARACTER_ARTWORK_PROMPTS.md). Each row retains the catalogue's `cards/<id>.webp` mapping; missing art uses the existing reusable placeholder loader.
+
+

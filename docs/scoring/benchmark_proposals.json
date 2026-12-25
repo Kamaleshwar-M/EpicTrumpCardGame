@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "sourceStandard": "Valmiki Ramayana / Vyasa Mahabharata",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "productionData": false,
+  "remainingCharactersScored": false,
+  "benchmarkReview": "docs/ATTRIBUTE_SCORING_BENCHMARK.md",
+  "characters": [
+    {
+      "id": "ramayana_rama",
+      "name": "Rama",
+      "epic": "RAMAYANA",
+      "scores": {
+        "POWER": 94,
+        "SPEED": 78,
+        "WISDOM": 88,
+        "STRATEGY": 85,
+        "COURAGE": 93,
+        "DEVOTION": 90
+      },
+      "confidence": "High/Medium; see attribute notes",
+      "evidence": "Bala Kanda bow feat; Ayodhya Kanda exile decision; Yuddha Kanda alliance and Ravana conflict",
+      "sourceTradition": "Valmiki Ramayana",
+      "reviewStatusByAttribute": {
+        "POWER": "OWNER_REVIEW_REQUIRED",
+        "SPEED": "OWNER_REVIEW_REQUIRED",
+        "WISDOM": "OWNER_REVIEW_REQUIRED",
+        "STRATEGY": "OWNER_REVIEW_REQUIRED",
+        "COURAGE": "OWNER_REVIEW_REQUIRED",
+        "DEVOTION": "OWNER_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "id": "ramayana_hanuman",
+      "name": "Hanuman",
+      "epic": "RAMAYANA",
+      "scores": {
+        "POWER": 94,
+        "SPEED": 96,
+        "WISDOM": 88,
+        "STRATEGY": 85,
+        "COURAGE": 96,
+        "DEVOTION": 99
+      },
+      "confidence": "High/Medium; see attribute notes",
+      "evidence": "Sundara Kanda ocean crossing, Lanka search and mission; Yuddha Kanda service",
+      "sourceTradition": "Valmiki Ramayana",
+      "reviewStatusByAttribute": {
+        "POWER": "OWNER_REVIEW_REQUIRED",
+        "SPEED": "OWNER_REVIEW_REQUIRED",
+        "WISDOM": "OWNER_REVIEW_REQUIRED",
+        "STRATEGY": "OWNER_REVIEW_REQUIRED",
+        "COURAGE": "OWNER_REVIEW_REQUIRED",
+        "DEVOTION": "OWNER_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "id": "mahabharata_krishna",
+      "name": "Krishna",
+      "epic": "MAHABHARATA",
+      "scores": {
+        "POWER": 55,
+        "SPEED": 55,
+        "WISDOM": 97,
+        "STRATEGY": 96,
+        "COURAGE": 82,
+        "DEVOTION": 90
+      },
+      "confidence": "Low for POWER/SPEED; Medium/High otherwise; see attribute notes",
+      "evidence": "Bhishma Parva Bhagavad Gita; Udyoga Parva peace embassy; war counsel",
+      "sourceTradition": "Vyasa Mahabharata",
+      "reviewStatusByAttribute": {
+        "POWER": "OWNER_REVIEW_REQUIRED",
+        "SPEED": "OWNER_REVIEW_REQUIRED",
+        "WISDOM": "OWNER_REVIEW_REQUIRED",
+        "STRATEGY": "OWNER_REVIEW_REQUIRED",
+        "COURAGE": "OWNER_REVIEW_REQUIRED",
+        "DEVOTION": "OWNER_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "id": "mahabharata_arjuna",
+      "name": "Arjuna",
+      "epic": "MAHABHARATA",
+      "scores": {
+        "POWER": 89,
+        "SPEED": 82,
+        "WISDOM": 80,
+        "STRATEGY": 88,
+        "COURAGE": 93,
+        "DEVOTION": 80
+      },
+      "confidence": "Medium/High; see attribute notes",
+      "evidence": "Bhishma Parva Gita dialogue; repeated battle episodes; Karna Parva duel",
+      "sourceTradition": "Vyasa Mahabharata",
+      "reviewStatusByAttribute": {
+        "POWER": "OWNER_REVIEW_REQUIRED",
+        "SPEED": "OWNER_REVIEW_REQUIRED",
+        "WISDOM": "OWNER_REVIEW_REQUIRED",
+        "STRATEGY": "OWNER_REVIEW_REQUIRED",
+        "COURAGE": "OWNER_REVIEW_REQUIRED",
+        "DEVOTION": "OWNER_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "id": "mahabharata_karna",
+      "name": "Karna",
+      "epic": "MAHABHARATA",
+      "scores": {
+        "POWER": 88,
+        "SPEED": 72,
+        "WISDOM": 66,
+        "STRATEGY": 76,
+        "COURAGE": 92,
+        "DEVOTION": 95
+      },
+      "confidence": "Low for SPEED; Medium/High otherwise; see attribute notes",
+      "evidence": "Karna Parva command and combat; persistent loyalty to Duryodhana; final duel",
+      "sourceTradition": "Vyasa Mahabharata",
+      "reviewStatusByAttribute": {
+        "POWER": "OWNER_REVIEW_REQUIRED",
+        "SPEED": "OWNER_REVIEW_REQUIRED",
+        "WISDOM": "OWNER_REVIEW_REQUIRED",
+        "STRATEGY": "OWNER_REVIEW_REQUIRED",
+        "COURAGE": "OWNER_REVIEW_REQUIRED",
+        "DEVOTION": "OWNER_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "id": "mahabharata_bhima",
+      "name": "Bhima",
+      "epic": "MAHABHARATA",
+      "scores": {
+        "POWER": 97,
+        "SPEED": 65,
+        "WISDOM": 60,
+        "STRATEGY": 70,
+        "COURAGE": 94,
+        "DEVOTION": 86
+      },
+      "confidence": "Low for SPEED/WISDOM/STRATEGY; Medium/High otherwise; see attribute notes",
+      "evidence": "Repeated physical contests; war episodes; Shalya Parva mace encounter",
+      "sourceTradition": "Vyasa Mahabharata",
+      "reviewStatusByAttribute": {
+        "POWER": "OWNER_REVIEW_REQUIRED",
+        "SPEED": "OWNER_REVIEW_REQUIRED",
+        "WISDOM": "OWNER_REVIEW_REQUIRED",
+        "STRATEGY": "OWNER_REVIEW_REQUIRED",
+        "COURAGE": "OWNER_REVIEW_REQUIRED",
+        "DEVOTION": "OWNER_REVIEW_REQUIRED"
+      }
+    },
+    {
+      "id": "ramayana_ravana",
+      "name": "Ravana",
+      "epic": "RAMAYANA",
+      "scores": {
+        "POWER": 92,
+        "SPEED": 55,
+        "WISDOM": 72,
+        "STRATEGY": 80,
+        "COURAGE": 88,
+        "DEVOTION": 50
+      },
+      "confidence": "Low for SPEED/DEVOTION; Medium/High otherwise; see attribute notes",
+      "evidence": "Valmiki Yuddha Kanda combat; Lanka counsel and decisions preceding the war",
+      "sourceTradition": "Valmiki Ramayana",
+      "reviewStatusByAttribute": {
+        "POWER": "OWNER_REVIEW_REQUIRED",
+        "SPEED": "OWNER_REVIEW_REQUIRED",
+        "WISDOM": "OWNER_REVIEW_REQUIRED",
+        "STRATEGY": "OWNER_REVIEW_REQUIRED",
+        "COURAGE": "OWNER_REVIEW_REQUIRED",
+        "DEVOTION": "OWNER_REVIEW_REQUIRED"
+      }
+    }
+  ]
+}
