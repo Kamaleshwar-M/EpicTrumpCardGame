@@ -4,4 +4,4 @@ One Android app module. `MainActivity` hosts Compose. `EpicTrumpApp` owns the Na
 
 `HostCommandProcessor` owns the preview session; `GameEngine` validates and produces transitions. Preparation UI owns transient timer/order/gesture state and sends final order through engine validation. Result values and winners come from `RoundRecord`. Keep this source-of-truth boundary if adding presentation behavior.
 
-`AndroidManifest.xml` declares Internet, network state, Wi-Fi, multicast and local-network permissions, but no networking code exists. Permissions are not evidence of connectivity. See [system](docs/SYSTEM_ARCHITECTURE.md), [application](docs/APPLICATION_ARCHITECTURE.md), and [engine](GAME_ENGINE_ARCHITECTURE.md) architecture pages.
+`AndroidManifest.xml` declares Internet, network state, Wi-Fi, multicast and local-network permissions, but no networking code exists. Permissions are not evidence of connectivity. See [system](SYSTEM_ARCHITECTURE.md), [application](APPLICATION_ARCHITECTURE.md), and [engine](GAME_ENGINE_ARCHITECTURE.md) architecture pages.

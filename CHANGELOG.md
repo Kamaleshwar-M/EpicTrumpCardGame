@@ -1,3 +1,8 @@
+## 2026-12-25 — Documentation structure and entry points
+- Grouped the project’s architecture, gameplay, catalogue, development/QA, and project-status documents into topic folders under docs/.
+- Rewrote README.md as a concise project overview and setup entry point, refreshed AGENTS.md with current architecture/rule boundaries and agent workflow, and rebuilt docs/README.md as the central index.
+- Updated the project-structure guide and repaired internal links and dataset references after the moves.
+- No source/gameplay changes. No builds or tests were run; local documentation links were checked.
 # Changelog
 
 ## 2026-11-04 — Complete global Rank proposal and image sizing audit

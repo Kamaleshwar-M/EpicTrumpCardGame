@@ -17,4 +17,4 @@
 - **Game stops on exhaustion:** expected explicit rule-decision state. Preserve the pot and report it; do not infer a winner/elimination.
 - **Settings reset:** expected; values are local composable state, not persisted.
 
-For runtime evidence collect filtered `adb logcat`; for build issues attach full Gradle output. See [Troubleshooting](TROUBLESHOOTING.md).
+For runtime evidence collect filtered `adb logcat`; for build issues attach full Gradle output. See [Troubleshooting](../project/TROUBLESHOOTING.md).

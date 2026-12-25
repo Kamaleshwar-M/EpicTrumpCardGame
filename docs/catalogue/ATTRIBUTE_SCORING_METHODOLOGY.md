@@ -45,7 +45,7 @@ Variants are not averaged. Record the textual edition and report disagreements a
 
 ## Review process
 
-1. Owner reviews the seven benchmark proposals in [the benchmark review](docs/ATTRIBUTE_SCORING_BENCHMARK.md) and the data-only file `docs/scoring/benchmark_proposals.json`.
+1. Owner reviews the seven benchmark proposals in [the benchmark review](ATTRIBUTE_SCORING_BENCHMARK.md) and the data-only file `scoring/benchmark_proposals.json`.
 2. Owner confirms source editions, calibration, rationales, confidence thresholds, and each value; update this document and preserve a review history.
 3. Only after explicit approval, apply the method to the remaining 93 and keep every new proposal `OWNER_REVIEW_REQUIRED` until individually approved.
 4. Only owner-approved values may be considered for production catalogue integration. UI and engine must consume data, not contain textual rationales or score-calculation logic.

@@ -12,4 +12,4 @@ This record distinguishes source-observed choices from documented historical rat
 | Local asset names use `<id>.webp` | Catalogue generates `cards/<id>.webp`; loader has a fallback | Exact dimensions and art rights are not specified |
 | AGP 9 built-in Kotlin with Compose compiler plugin | Root/app Gradle files; redundant Kotlin Android plugin was removed and a debug build succeeded | Current compatibility fix recorded in CHANGELOG |
 
-Items requiring future decisions include persistence schema/ownership, how to represent authenticated remote players, asset dimension/crop policy, and the unresolved exhaustion rules. See `KNOWN_LIMITATIONS.md` and `GAME_RULES.md`.
+Items requiring future decisions include persistence schema/ownership, how to represent authenticated remote players, asset dimension/crop policy, and the unresolved exhaustion rules. See [known limitations](../project/KNOWN_LIMITATIONS.md) and [game rules](../gameplay/GAME_RULES.md).

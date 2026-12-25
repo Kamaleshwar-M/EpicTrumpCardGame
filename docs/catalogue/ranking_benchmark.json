@@ -11,10 +11,10 @@
   "remainingCharactersRanked": true,
   "globalProposalCount": 100,
   "globalRanksCover": [1, 100],
-  "globalProposalDataset": "docs/global_ranking_proposals.json",
-  "globalProposalDocument": "docs/global_ranking_proposals.md",
+  "globalProposalDataset": "global_ranking_proposals.json",
+  "globalProposalDocument": "global_ranking_proposals.md",
   "allGlobalProposalsRequireOwnerReview": true,
-  "benchmarkReview": "docs/RANKING_BENCHMARK.md",
+  "benchmarkReview": "RANKING_BENCHMARK.md",
   "methodology": "RANKING_METHODOLOGY.md",
   "proposals": [
     { "characterId": "ramayana_rama", "name": "Rama", "epic": "RAMAYANA", "cohortPosition": 1, "globalRank": 1, "status": "OWNER_REVIEW_REQUIRED", "references": ["Valmiki Ramayana, Bala Kanda, Sarga 67", "Valmiki Ramayana, Yuddha Kanda, Sarga 103 (benchmark locator)"] },

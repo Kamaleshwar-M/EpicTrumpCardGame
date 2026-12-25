@@ -1,58 +1,46 @@
-# Instructions for coding agents
+# Agent instructions
 
-## Project identity and stage
-EPIC TRUMP is a Kotlin Android card-game project inspired by Ramayana and Mahabharata characters. Its intended experience is a 2–4 player, host-authoritative Top Trumps style game. The current app is a single-device engine-backed preview with Single Player AI opponents and a disconnected Multiplayer preview. It is not connected multiplayer and is not release-ready.
+This file is the working guide for coding agents in EPIC TRUMP. Follow it before making project changes. The human-readable entry point is [README.md](README.md); the full documentation map is [docs/README.md](docs/README.md).
 
-## Required reading order
-Before changing source, read these in order:
-1. `AGENTS.md`.
-2. `README.md`.
-3. `docs/README.md`.
-4. `docs/PROJECT_OVERVIEW.md`.
-5. `docs/TECH_STACK.md`.
-6. `docs/APPLICATION_ARCHITECTURE.md` and `GAME_ENGINE_ARCHITECTURE.md`.
-7. `GAME_RULES.md`.
-8. The relevant UI specification or supporting rule page.
-9. `TEST_STRATEGY.md` and `IMPLEMENTATION_STATUS.md`.
+## Read first
 
-Read other indexed documents as relevant. Source code and owner-approved rules outrank descriptive documentation when reporting a mismatch. Never silently resolve a rule ambiguity.
+For a source change, read these in order:
+
+1. [Project README](README.md) and [documentation index](docs/README.md).
+2. [Implementation status](docs/project/IMPLEMENTATION_STATUS.md) and [project structure](docs/architecture/PROJECT_STRUCTURE.md).
+3. [Architecture overview](docs/architecture/APPLICATION_ARCHITECTURE.md), [game engine architecture](docs/architecture/GAME_ENGINE_ARCHITECTURE.md), and [game rules](docs/gameplay/GAME_RULES.md).
+4. The relevant screen, catalogue, setup, or QA documents linked from the index.
+5. Relevant source and tests.
+
+Source code and owner-approved rules are authoritative. Documentation is not proof that behavior was compiled or run. Never silently resolve a gameplay ambiguity.
+
+## Project state
+
+EPIC TRUMP is an Android app project with a pure Kotlin rules engine and Jetpack Compose presentation. The current experience is a single-device preview with Single Player AI. Multiplayer is not connected to transport. Production Rank/value assignments and character art remain unapproved or absent. Check the implementation status before relying on any feature claim.
 
 ## Architecture boundaries
-- Compose screens render and collect user actions. Navigation and the current preview session holder live in `ui/navigation/EpicTrumpApp.kt`.
-- `GameSession` and other domain records are the gameplay state. `GameEngine` performs deterministic pure Kotlin transitions. `HostCommandProcessor` serializes host commands, checks revisions and command IDs, and owns the current session in the preview.
-- UI must not calculate winners, mutate card ownership independently, or create a second gameplay rules implementation. Show results from `RoundRecord` and current session snapshots.
-- Catalogue metadata belongs in `data/EpicTrumpCatalogue.kt`; synthetic values belong only in `PreviewCardFactory`. The catalogue is not approved final game data.
-- AI decisions must use `AiDecisionView` only. Do not pass `GameSession`, opponent cards, or hidden future decks directly to `AiPlayerAgent`. AI returns existing `HostAction` commands and must use the same processor/engine as human players.
-- Keep the domain independent of Compose, Android APIs, and transport. Future networking should adapt authenticated commands to `HostCommandProcessor`, not replace gameplay rules.
-- There is no ViewModel, dependency injection, persistence, repository layer, or network adapter today. Do not claim these exist.
+
+- Domain models and rules live under app/src/main/java/com/epictrump/app/domain. Keep the game engine independent of Compose, Android, and networking.
+- GameEngine owns gameplay transitions. HostCommandProcessor is the command boundary and authoritative session owner for the preview.
+- Compose renders state and submits actions. It must not determine winners, mutate card ownership separately, or create a duplicate rules implementation.
+- AI decisions use only the redacted AiDecisionView; never pass AI agents a GameSession, opponents’ cards, or hidden future decks. AI actions go through the same host processor and engine as human actions.
+- Catalogue identities belong in data/EpicTrumpCatalogue.kt. Synthetic demonstration values belong in PreviewCardFactory; they are not final catalogue data.
+- Do not claim there is a ViewModel, persistence layer, dependency injection system, repository layer, network adapter, or online multiplayer unless source actually implements it.
 
 ## Rules that require owner approval to change
-- Two players: 50–100 total cards, even totals. Three players: 75–99, multiples of three. Four players: exactly 100. Distribution is equal.
-- Preparation lasts 45 seconds. Numbered cards sort first in ascending order; unnumbered cards preserve their relative order. The deck locks when preparation expires.
-- Rank is separate from the six configurable gameplay attributes. Rank 1 determines the initial caller.
-- The caller chooses an attribute. The highest value wins; the winner receives all round and accumulated pot cards at the back and calls next.
-- A top-value tie moves played cards into the pending pot. Only tied players participate in repeated Clash; the first valid host-accepted claim receives attribute selection. The final winner receives the whole pot.
-- Confirmed leave excludes the player's remaining deck; cards already in the pending pot stay there. Zero-card players are eliminated; one active player wins automatically. A Clash with fewer than two tied active participants while multiple players remain stops with a preserved pot and an owner decision.
-- The global Rank range 1–100 is owner-specified. The owner has authorized proposals for all 100 characters after reviewing the seven-character benchmark gate; keep every story-based proposal `OWNER_REVIEW_REQUIRED` and separate from production Rank data. Stat values and artwork remain provisional or missing. The confirmed zero-card elimination rule applies after a reveal. Only the multiple-active-player Clash stalemate remains unresolved; do not invent a pot winner.
 
-## Development constraints
-Do not redesign working architecture, change the supplied 100 names/grouping, add client-side winner logic, introduce networking before the owner authorizes that milestone, or add billing/ads outside an authorized task. Do not introduce copyrighted artwork. Avoid replacing unrelated user edits. Make only task-scoped changes. Build/test only when the user authorizes or asks for validation; never claim validation that did not occur. Do not launch an app/emulator without authorization.
+- Deck totals and equal dealing follow [GAME_RULES.md](docs/gameplay/GAME_RULES.md).
+- Preparation lasts 45 seconds. Numbered cards sort first in ascending order; unnumbered cards keep their original relative order; the deck locks at expiry.
+- Rank is separate from POWER, SPEED, WISDOM, STRATEGY, COURAGE, and DEVOTION. Rank 1 calls first.
+- The caller chooses an attribute; highest value wins the round and accumulated pot. Only tied players take part in repeated Clash. The winner calls next.
+- Confirmed leave/elimination and exhaustion behavior must follow the written rule and engine state. Preserve unresolved Clash pot cases; do not invent an outcome.
+- All 100 character names and epic groupings are fixed. Story-based Rank and attribute proposals remain review-only until approved. Do not copy them into production data or label preview values as final.
 
-## Coding and documentation conventions observed
-- Kotlin files use packages under `com.epictrump.app`; domain, data, UI navigation and screen code are separated by package.
-- Types use PascalCase; functions and properties use lower camelCase. Domain data is represented with Kotlin data classes/enums and transitions return `EngineResult`.
-- Compose entry functions are `@Composable`; local presentation state uses Compose state. There is no app-wide ViewModel convention.
-- Keep user-visible content clearly labelled when it is preview-only. Surface recoverable errors instead of silently dropping failed domain operations.
-- Dependencies are declared in `app/build.gradle.kts`; there is no version catalog. Preserve pinned versions and avoid unnecessary dependencies.
-- Tests are JUnit 4 pure JVM tests under `app/src/test/java`; assertions are deterministic and use seeded `Random` where shuffle order matters.
-- Markdown uses relative links, states whether behavior is source-inspected or validated, and distinguishes implemented, preview, planned, and unresolved work.
+## Change and validation rules
 
-## Change records and Git handoff
-For meaningful work, update the relevant indexed documentation and add a `CHANGELOG.md` entry describing purpose, files, tests/builds actually run, and outstanding issues. Before staging, review `git status` and diffs so unrelated edits are not included. Report exact review, stage, commit, and push commands, substituting the user's actual remote/branch where repository settings do not establish them.
-
-## Exit, artwork, and scoring work
-- Confirmed gameplay exit sends `HostAction.RequestElimination` through `HostCommandProcessor`. The engine excludes the leaver’s remaining deck, preserves cards already in the pending pot, marks the player eliminated, and automatically wins the sole remaining active player. A Clash stalemate with fewer than two tied active players and multiple active players remains unresolved; preserve the pot.
-- Home/Back confirmation cancellation must be state-neutral. Commands must be submitted once and through the existing host processor. Do not add screen-local elimination logic.
-- Artwork IDs and paths come from `EpicTrumpCatalogue`; assets target `app/src/main/assets/cards/<catalogue-id>.webp`. Missing art must use `CharacterArtwork` fallback. Never label prompts as generated images.
-- Attribute scoring uses Valmiki Ramayana/Vyasa Mahabharata as documented; the seven attribute benchmark proposals are `OWNER_REVIEW_REQUIRED`, so do not score the remaining 93 until the owner reviews that benchmark. Story-based Rank proposals are separate from attribute scores; a complete 100-character Rank proposal set now exists and remains review-only. Do not add proposals to production catalogue or synthetic preview attribute values.
-- Keep `docs/README.md`, root status, rules, changelog, artwork manifest, scoring methodology/benchmark, and relevant UI/architecture docs consistent. State whether validation actually ran; current task forbids running builds/tests/app/emulator.
+- Keep changes scoped. Do not add networking, billing, advertising, online matchmaking, or new gameplay features without an explicit task.
+- Avoid new dependencies and unnecessary architecture changes.
+- Update the relevant topic documentation and [CHANGELOG.md](CHANGELOG.md) for meaningful changes. Mark features accurately as implemented, preview-only, proposed, unresolved, or verified.
+- Do not run builds, tests, or launch the app/emulator unless the user asks or authorizes it. State clearly what was and was not validated.
+- Review git status and the diff before preparing a handoff. Do not commit or push unless the user explicitly authorizes that operation.
+- Do not add secrets, local.properties, build outputs, or machine-specific paths to Git.

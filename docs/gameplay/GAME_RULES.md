@@ -40,7 +40,7 @@ An all-cards winner, last-active-player win, or timer result ends the match with
 
 All 100 story-based Rank assignments now have review-only proposals; production assignments remain missing until approval. Owner review remains necessary for the proposed rankings and source baseline, the multi-player Clash stalemate, and whether a repeated Clash attribute must differ from the previous one. Timed ties remain unresolved until Rank assignments are approved and integrated.
 
-See [edge cases](docs/EDGE_CASES.md), [engine architecture](GAME_ENGINE_ARCHITECTURE.md), and [Rank catalogue format](CARD_CATALOGUE_FORMAT.md).
+See [edge cases](EDGE_CASES.md), [engine architecture](../architecture/GAME_ENGINE_ARCHITECTURE.md), and [Rank catalogue format](../catalogue/CARD_CATALOGUE_FORMAT.md).
 
 ## Global Rank requirements
 The production catalogue must contain exactly 100 unique character IDs, each with one integer Rank; ranks must be globally unique in the approved 1–100 range. Rank remains separate from the six attributes and attached to the character, identically for human and AI ownership. Current source has 100 catalogue entries but every production Rank is null. The seven story-based benchmark positions are review-only cohort positions, not global Rank assignments. Timed point ties therefore stop without a winner until all approved Rank assignments are integrated.

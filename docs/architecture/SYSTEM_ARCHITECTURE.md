@@ -20,4 +20,4 @@ flowchart TD
 
 The catalogue stores 100 names, epic group, generated IDs and expected asset paths, with rank/attribute values unset. `PreviewCardFactory` adds deterministic temporary cards for demonstration. No database, file persistence, client snapshot projection, host socket or discovery service exists.
 
-See [application architecture](APPLICATION_ARCHITECTURE.md), [engine architecture](../GAME_ENGINE_ARCHITECTURE.md) and [data flow](DATA_FLOW.md). This diagram is based on source inspection; it is not a runtime trace.
+See [application architecture](APPLICATION_ARCHITECTURE.md), [engine architecture](GAME_ENGINE_ARCHITECTURE.md) and [data flow](DATA_FLOW.md). This diagram is based on source inspection; it is not a runtime trace.

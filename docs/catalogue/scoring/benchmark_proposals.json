@@ -4,7 +4,7 @@
   "status": "OWNER_REVIEW_REQUIRED",
   "productionData": false,
   "remainingCharactersScored": false,
-  "benchmarkReview": "docs/ATTRIBUTE_SCORING_BENCHMARK.md",
+  "benchmarkReview": "../ATTRIBUTE_SCORING_BENCHMARK.md",
   "characters": [
     {
       "id": "ramayana_rama",

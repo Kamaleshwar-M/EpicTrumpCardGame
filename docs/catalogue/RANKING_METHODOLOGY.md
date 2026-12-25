@@ -2,7 +2,7 @@
 
 ## Status and approval boundary
 
-This is a proposed method. The owner has specified the global range **1–100**, with 1 highest and 100 lowest, and has authorized a complete 100-character proposal set after reviewing the benchmark gate. Every assignment in [the complete proposal dataset](docs/global_ranking_proposals.md) remains `OWNER_REVIEW_REQUIRED`; none is approved production data. The seven benchmark positions remain a comparison cohort whose relative order is preserved in the global proposal.
+This is a proposed method. The owner has specified the global range **1–100**, with 1 highest and 100 lowest, and has authorized a complete 100-character proposal set after reviewing the benchmark gate. Every assignment in [the complete proposal dataset](global_ranking_proposals.md) remains `OWNER_REVIEW_REQUIRED`; none is approved production data. The seven benchmark positions remain a comparison cohort whose relative order is preserved in the global proposal.
 
 ## Source boundary
 
@@ -31,7 +31,7 @@ Before production integration, require exactly the agreed 100 character IDs, one
 
 ## Review sequence
 
-1. Review or revise the seven-character cohort and the complete set in [the benchmark](docs/RANKING_BENCHMARK.md), [readable global proposal table](docs/global_ranking_proposals.md), and [machine-readable proposal dataset](docs/global_ranking_proposals.json).
+1. Review or revise the seven-character cohort and the complete set in [the benchmark](RANKING_BENCHMARK.md), [readable global proposal table](global_ranking_proposals.md), and [machine-readable proposal dataset](global_ranking_proposals.json).
 2. Confirm the English locator baseline or designate a Sanskrit recension/critical edition and translation for final source checks.
 3. Review all 100 assignments and unresolved source-tradition cases; keep every assignment `OWNER_REVIEW_REQUIRED` until explicit approval.
 4. Integrate only approved assignments; retain proposals and review history separately from production data.

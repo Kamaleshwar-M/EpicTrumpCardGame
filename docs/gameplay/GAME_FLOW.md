@@ -1,6 +1,6 @@
 # Game flow
 
-Rule details and owner decisions live in the root [GAME_RULES](../GAME_RULES.md). This chart describes the engine and presentation flow.
+Rule details and owner decisions live in [GAME_RULES.md](GAME_RULES.md). This chart describes the engine and presentation flow.
 
 ```mermaid
 flowchart TD
